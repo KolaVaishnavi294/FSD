@@ -1,0 +1,16 @@
+
+import React from "react";
+export default function App(){
+const fruits = ["Apple","Banana","Mango", "Orange", "Grapes"];
+return(
+<div style={{padding:20}}>
+<h2>23A91A6126</h2>
+<h2>Rendering Lists Example</h2>
+<u1>
+{fruits.map((fruit, index)=>(
+<li key={index}>{fruit}</li>
+))}
+</ul>
+</div>
+);
+}

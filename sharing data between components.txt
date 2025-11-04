@@ -1,0 +1,18 @@
+
+
+import React, { createContext, useContext } from "react";
+const UserContext = createContext();
+
+function Child(){
+const user = useContext(UserContext);
+return <h2>23A91A6126<br></br>Hello, {user}!</h2>;
+}
+
+function Parent(){
+return (
+<UserContext.Provider value="Vaishnav ">
+<Child/>
+</UserContext.Provider>
+);
+}
+export default Parent;

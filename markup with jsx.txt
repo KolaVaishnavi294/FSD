@@ -1,0 +1,14 @@
+App.jsx code 
+import React from "react";
+function App(){
+const name="23A91A6126\nVaishu";
+const year= new Date().getFullYear();
+
+return(
+<div>
+<hI>Welcome, {name}</hI>
+<p>2+3={2+3}</p>
+</div>
+);
+}
+export default App;

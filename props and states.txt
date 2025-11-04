@@ -1,0 +1,17 @@
+
+import React, {useState) from "react";
+function Greeting(props){
+    return <h2>Hello 23A91A6126,       {props.name}!</h2>;
+}
+
+export default function App(){
+const [count, setCount] =useState(0);
+return(
+<div style={{textAlign: "center",marginTop: "50px"}}>
+<Greeting name = "Vaishu"/>
+<p>Current Count: {count}</p>
+<button onClick={()=> setCount(count +1)}>Increase</button>
+<button onClick={()=> setCount(count-1)}>Decrease</button>
+</div>
+);
+}
